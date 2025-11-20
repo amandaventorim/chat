@@ -128,12 +128,12 @@ if __name__ == "__main__":
     import uvicorn
 
     # Inicia servidor Uvicorn
-    # - host="0.0.0.0": Aceita conexões de qualquer IP
+    # - host="127.0.0.1": Aceita conexões apenas locais
     # - port=8000: Porta padrão
     # - reload=True: Reinicia automaticamente ao detectar mudanças (desenvolvimento)
     uvicorn.run(
         "main:app",
-        host="0.0.0.0",
+        host="127.0.0.1",
         port=8000,
         reload=True
     )
